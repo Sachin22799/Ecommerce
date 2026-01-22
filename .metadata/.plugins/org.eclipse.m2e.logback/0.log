@@ -1,0 +1,69 @@
+2026-01-22 10:42:27,970 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-01-22 10:43:23,780 [Worker-4: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.admin:Ecommerce_Admin_Module:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_Admin_Module\pom.xml.
+2026-01-22 10:43:24,425 [Worker-4: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.common:Ecommerce_Common_Module:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_Common_Module\pom.xml.
+2026-01-22 10:43:24,595 [Worker-4: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.customer:Ecommerce_Custommer_Module:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_Custommer_Module\pom.xml.
+2026-01-22 10:43:24,781 [Worker-4: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.seller:Ecommerce_Seller_Module:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_Seller_Module\pom.xml.
+2026-01-22 10:43:24,952 [Worker-4: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.ui:Ecommerce_UI_Modul:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_UI_Module\pom.xml.
+2026-01-22 10:43:29,159 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Seller_Module/src/main/java
+2026-01-22 10:43:29,160 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Seller_Module/src/main/resources
+2026-01-22 10:43:29,180 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Seller_Module/src/main/resources
+2026-01-22 10:43:29,198 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Seller_Module/src/test/java
+2026-01-22 10:43:30,098 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_UI_Module/src/main/java
+2026-01-22 10:43:30,099 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_UI_Module/src/main/resources
+2026-01-22 10:43:30,102 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_UI_Module/src/main/resources
+2026-01-22 10:43:30,106 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_UI_Module/src/test/java
+2026-01-22 10:43:30,534 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Custommer_Module/src/main/java
+2026-01-22 10:43:30,534 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Custommer_Module/src/main/resources
+2026-01-22 10:43:30,544 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Custommer_Module/src/main/resources
+2026-01-22 10:43:30,555 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Custommer_Module/src/test/java
+2026-01-22 10:43:31,338 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Admin_Module/src/main/java
+2026-01-22 10:43:31,339 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Admin_Module/src/main/resources
+2026-01-22 10:43:31,348 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Admin_Module/src/main/resources
+2026-01-22 10:43:31,352 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Admin_Module/src/test/java
+2026-01-22 10:43:31,943 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Common_Module/src/main/java
+2026-01-22 10:43:31,944 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Common_Module/src/main/resources
+2026-01-22 10:43:31,948 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Common_Module/src/main/resources
+2026-01-22 10:43:31,952 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Common_Module/src/test/java
+2026-01-22 10:43:32,500 [Worker-4: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 5 project(s) in 12 sec
+2026-01-22 10:43:32,862 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2026-01-22 10:43:34,290 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.admin:Ecommerce_Admin_Module:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_Admin_Module\pom.xml.
+2026-01-22 10:43:34,756 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.common:Ecommerce_Common_Module:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_Common_Module\pom.xml.
+2026-01-22 10:43:34,879 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.customer:Ecommerce_Custommer_Module:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_Custommer_Module\pom.xml.
+2026-01-22 10:43:35,005 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.seller:Ecommerce_Seller_Module:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_Seller_Module\pom.xml.
+2026-01-22 10:43:35,124 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.ecommerce.ui:Ecommerce_UI_Modul:0.0.1-SNAPSHOT @ E:\Ecommerce\Ecommerce_UI_Module\pom.xml.
+2026-01-22 10:43:36,854 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Admin_Module/src/main/java
+2026-01-22 10:43:36,854 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Admin_Module/src/main/resources
+2026-01-22 10:43:36,854 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Admin_Module/src/main/resources
+2026-01-22 10:43:36,855 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Admin_Module/src/test/java
+2026-01-22 10:43:37,169 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Common_Module/src/main/java
+2026-01-22 10:43:37,170 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Common_Module/src/main/resources
+2026-01-22 10:43:37,170 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Common_Module/src/main/resources
+2026-01-22 10:43:37,171 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Common_Module/src/test/java
+2026-01-22 10:43:37,615 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Custommer_Module/src/main/java
+2026-01-22 10:43:37,615 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Custommer_Module/src/main/resources
+2026-01-22 10:43:37,616 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Custommer_Module/src/main/resources
+2026-01-22 10:43:37,617 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Custommer_Module/src/test/java
+2026-01-22 10:43:37,918 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Seller_Module/src/main/java
+2026-01-22 10:43:37,918 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Seller_Module/src/main/resources
+2026-01-22 10:43:37,918 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_Seller_Module/src/main/resources
+2026-01-22 10:43:37,919 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_Seller_Module/src/test/java
+2026-01-22 10:43:38,253 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_UI_Module/src/main/java
+2026-01-22 10:43:38,253 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_UI_Module/src/main/resources
+2026-01-22 10:43:38,257 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Ecommerce_UI_Module/src/main/resources
+2026-01-22 10:43:38,259 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Ecommerce_UI_Module/src/test/java
+2026-01-22 10:43:39,045 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 5 poms: local refresh takes 0.00 sec, refresh facades takes 3.00 sec, update config takes 1.00 sec 
+2026-01-22 10:43:42,050 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-01-22 10:43:42,050 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered properties files.
+2026-01-22 10:43:42,055 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 1 resource
+2026-01-22 10:43:42,082 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-01-22 10:43:42,091 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-01-22 10:43:42,091 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered properties files.
+2026-01-22 10:43:42,091 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory E:\Ecommerce\Ecommerce_Common_Module\src\test\resources
+2026-01-22 10:43:45,422 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-01-22 10:43:45,422 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered properties files.
+2026-01-22 10:43:45,424 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 1 resource
+2026-01-22 10:43:45,436 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 157 resources
+2026-01-22 10:43:46,901 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-01-22 10:43:46,902 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered properties files.
+2026-01-22 10:43:46,902 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory E:\Ecommerce\Ecommerce_UI_Module\src\test\resources
+2026-01-22 10:52:20,719 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
